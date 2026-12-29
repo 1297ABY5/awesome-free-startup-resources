@@ -489,3 +489,4 @@ If you have another additional awesome free resource, please feel free to add it
 - [**Pitcherific**](https://pitcherific.com/): Pitcherific helps you create, train, and improve your pitch.
 - [**Startup Equity Calculator**](https://startupequity.io/): Figure out how much equity to grant new hires in seconds.
 - [**Picatic**](https://www.picatic.com/): Free event registration platform to host events.
+- [**Bid/No-Bid Decision Checklist**](https://github.com/1297ABY5/bid-no-bid-decision-checklist): Markdown checklist for deciding whether a tender or RFP is worth bidding on, with 5 knockout checks, 12 weighted criteria and GO, CONDITIONAL or NO-GO thresholds.
